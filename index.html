@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CIRCUIT QUEST — portfolio of Amin Mammadzade, Electrical and Electronics Engineering student at ADA University."
+    />
+    <title>CIRCUIT QUEST | Amin Mammadzade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="particles-bg" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="Amin Mammadzade home page">
+          <span class="brand-mark">A</span>
+          <span class="brand-text">Amin Mammadzade</span>
+        </a>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a
+            href="https://github.com/Zwoxy14"
+            target="_blank"
+            rel="noreferrer noopener"
+            class="nav-icon"
+            aria-label="GitHub profile"
+            >GH</a
+          >
+          <a
+            href="https://www.linkedin.com/in/amin-mammadzada-833427399/"
+            target="_blank"
+            rel="noreferrer noopener"
+            class="nav-icon"
+            aria-label="LinkedIn profile"
+            >IN</a
+          >
+          <button id="soundToggle" class="sound-toggle" type="button" aria-label="Toggle sound" aria-pressed="false">
+            <span class="sound-icon">🔇</span>
+          </button>
+          <div class="music-controls" role="group" aria-label="Background music controls">
+            <button id="musicToggle" class="sound-toggle music-toggle" type="button" aria-label="Play background music" aria-pressed="false" title="Play background music">
+              <span aria-hidden="true">♫</span>
+            </button>
+            <button id="musicMute" class="sound-toggle music-mute" type="button" aria-label="Mute background music" aria-pressed="false" title="Mute background music">
+              <span aria-hidden="true">♪</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow">ADA UNIVERSITY • EE ENGINEERING • SECOND YEAR</p>
+          <h1>CIRCUIT QUEST</h1>
+          <p class="subtitle">Your Journey. Your Missions.</p>
+          <p class="intro">
+            Hi, I'm Amin — an Electrical and Electronics Engineering student at ADA University,
+            exploring technology, developing new skills, and building connections along the way.
+          </p>
+          <div class="cta-row">
+            <a class="button button-primary" href="about.html#missions">Start Journey</a>
+            <a class="button button-secondary" href="projects.html">Explore Projects</a>
+            <a class="button button-ghost" href="https://github.com/Zwoxy14" target="_blank" rel="noreferrer noopener">View GitHub</a>
+          </div>
+          <div class="scroll-indicator" aria-label="Scroll down">
+            <span>Scroll</span>
+            <span class="scroll-arrow">↓</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Futuristic character scene">
+          <div class="pixel-scene" data-depth="1">
+            <div class="sky-lights"></div>
+            <div class="city-block city-block-left"></div>
+            <div class="city-block city-block-right"></div>
+            <div class="platform platform-1"></div>
+            <div class="platform platform-2"></div>
+            <div class="character">
+              <div class="head"></div>
+              <div class="body"></div>
+              <div class="arm arm-left"></div>
+              <div class="arm arm-right"></div>
+              <div class="leg leg-left"></div>
+              <div class="leg leg-right"></div>
+            </div>
+            <div class="data-panel panel-one">EAPP ✓</div>
+            <div class="data-panel panel-two">EE</div>
+            <div class="data-panel panel-three">Team</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mission-preview container" id="missions">
+        <div class="section-heading">
+          <p class="eyebrow">Mission overview</p>
+          <h2>Core missions</h2>
+        </div>
+        <div class="card-grid">
+          <article class="info-card">
+            <span class="card-index">01</span>
+            <h3>Academic path</h3>
+            <p>Electrical and Electronics Engineering student at ADA University, building a strong foundation in problem solving and technical learning.</p>
+          </article>
+          <article class="info-card">
+            <span class="card-index">02</span>
+            <h3>Leadership</h3>
+            <p>Served as team leader in ADA Watchmen, coordinating tasks, supporting teammates, and helping organize operational activities.</p>
+          </article>
+          <article class="info-card">
+            <span class="card-index">03</span>
+            <h3>Community</h3>
+            <p>Worked with CineMates Club as event manager, supporting planning and smooth execution of activities and teamwork.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="snapshot container">
+        <div class="section-heading">
+          <p class="eyebrow">Profile snapshot</p>
+          <h2>Who I am</h2>
+        </div>
+        <div class="snapshot-grid">
+          <div class="profile-card">
+            <img class="profile-placeholder profile-photo" src="images/profile/amin-profile.jpeg" alt="Portrait of Amin Mammadzade" />
+          </div>
+          <div class="story-panel">
+            <ul>
+              <li><strong>University:</strong> ADA University</li>
+              <li><strong>Major:</strong> Electrical and Electronics Engineering</li>
+              <li><strong>Academic status:</strong> Second-year student</li>
+              <li><strong>EAPP:</strong> Successfully completed</li>
+            </ul>
+          </div>
+          <div class="skill-panel">
+            <h3>Core strengths</h3>
+            <div class="tag-list">
+              <span>Problem Solving</span>
+              <span>Team Collaboration</span>
+              <span>Project Management</span>
+              <span>Critical Thinking</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Amin Mammadzade</p>
+        <div class="footer-links">
+          <a href="https://github.com/Zwoxy14" target="_blank" rel="noreferrer noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/amin-mammadzada-833427399/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

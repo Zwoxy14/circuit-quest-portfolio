@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="About Amin Mammadzade, a second-year Electrical and Electronics Engineering student at ADA University."
+    />
+    <title>About | Amin Mammadzade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="about">
+    <div class="particles-bg" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="Amin Mammadzade home page">
+          <span class="brand-mark">A</span>
+          <span class="brand-text">Amin Mammadzade</span>
+        </a>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link active">About</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a
+            href="https://github.com/Zwoxy14"
+            target="_blank"
+            rel="noreferrer noopener"
+            class="nav-icon"
+            aria-label="GitHub profile"
+            >GH</a
+          >
+          <a
+            href="https://www.linkedin.com/in/amin-mammadzada-833427399/"
+            target="_blank"
+            rel="noreferrer noopener"
+            class="nav-icon"
+            aria-label="LinkedIn profile"
+            >IN</a
+          >
+          <button id="soundToggle" class="sound-toggle" type="button" aria-label="Toggle sound" aria-pressed="false">
+            <span class="sound-icon">🔇</span>
+          </button>
+          <div class="music-controls" role="group" aria-label="Background music controls">
+            <button id="musicToggle" class="sound-toggle music-toggle" type="button" aria-label="Play background music" aria-pressed="false" title="Play background music">
+              <span aria-hidden="true">♫</span>
+            </button>
+            <button id="musicMute" class="sound-toggle music-mute" type="button" aria-label="Mute background music" aria-pressed="false" title="Mute background music">
+              <span aria-hidden="true">♪</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-about">
+      <section class="page-hero container">
+        <p class="eyebrow">Mission log</p>
+        <h1>About Amin</h1>
+        <p class="page-subtitle">Exploring technology, leadership, teamwork, and personal growth.</p>
+      </section>
+
+      <section class="game-shell container" id="missions" aria-labelledby="game-title">
+        <div class="game-heading">
+          <div>
+            <p class="eyebrow">Playable portfolio adventure</p>
+            <h2 id="game-title">Circuit Quest</h2>
+          </div>
+          <div class="game-actions">
+            <button class="game-button" id="pauseGame" type="button" aria-pressed="false">Pause</button>
+            <button class="game-button" id="restartGame" type="button">Restart</button>
+          </div>
+        </div>
+        <div class="game-hud" aria-live="polite">
+          <div class="hud-cell"><span class="hud-label">Crystals</span><strong id="crystalCount">0 / 20</strong></div>
+          <div class="hud-cell hud-mission"><span class="hud-label" id="missionName">Mission 1</span><strong id="missionObjective">Collect 3 crystals and reach the beacon.</strong></div>
+          <div class="hud-progress" aria-label="Mission progress"><span id="missionProgress"></span></div>
+        </div>
+        <div class="game-frame">
+          <canvas id="questGame" tabindex="0" aria-label="Circuit Quest platform game. Use arrow keys or A and D to move, space to jump, and E to interact."></canvas>
+          <div class="game-photo-layer" id="gamePhotoLayer" aria-label="Personal photo frames in the game world">
+            <button class="game-photo-slot" type="button" data-world-x="145" style="--photo-top: 210px" aria-label="Open Amin profile photo">
+              <span class="photo-frame">
+                <img src="images/profile/amin-profile.jpeg" alt="Portrait of Amin Mammadzade" />
+                <span class="photo-placeholder" aria-hidden="true">Add profile photo</span>
+              </span>
+              <span class="photo-caption">PLAYER PROFILE</span>
+            </button>
+            <button class="game-photo-slot" type="button" data-world-x="1735" style="--photo-top: 206px" aria-label="Open ADA University campus photo">
+              <span class="photo-frame">
+                <img src="images/university/ada-campus.jpg" alt="ADA University campus photograph" />
+                <span class="photo-placeholder" aria-hidden="true">Add campus photo</span>
+              </span>
+              <span class="photo-caption">CAMPUS VIEW</span>
+            </button>
+            <button class="game-photo-slot" type="button" data-world-x="1995" style="--photo-top: 206px" aria-label="Open ADA University photograph">
+              <span class="photo-frame">
+                <img src="images/university/ada-university.png" alt="ADA University photograph" />
+                <span class="photo-placeholder" aria-hidden="true">Add university photo</span>
+              </span>
+              <span class="photo-caption">ADA UNIVERSITY</span>
+            </button>
+            <button class="game-photo-slot" type="button" data-world-x="3025" style="--photo-top: 206px" aria-label="Open robotics and breadboard photograph">
+              <span class="photo-frame">
+                <img src="images/robotics/robotics-breadboard.jpg" alt="Robotics project photograph with breadboard and electronics" />
+                <span class="photo-placeholder" aria-hidden="true">Add lab photo</span>
+              </span>
+              <span class="photo-caption">ROBOTICS LAB</span>
+            </button>
+            <button class="game-photo-slot" type="button" data-world-x="3740" style="--photo-top: 206px" aria-label="Open digital logic gates project photograph">
+              <span class="photo-frame">
+                <img src="images/projects/digital-logic-gates.jpeg" alt="Digital logic gates breadboard and electronic components" />
+                <span class="photo-placeholder" aria-hidden="true">Add project photo</span>
+              </span>
+              <span class="photo-caption">LOGIC GATES</span>
+            </button>
+            <button class="game-photo-slot" type="button" data-world-x="4405" style="--photo-top: 206px" aria-label="Open CineMates Club event photo">
+              <span class="photo-frame">
+                <img src="images/cinemates/cinemates-event.jpeg" alt="CineMates Club event photograph" />
+                <span class="photo-placeholder" aria-hidden="true">Add event photo</span>
+              </span>
+              <span class="photo-caption">CINEMATES EVENT</span>
+            </button>
+            <button class="game-photo-slot" type="button" data-world-x="5055" style="--photo-top: 206px" aria-label="Open ADA Watchmen team photo">
+              <span class="photo-frame">
+                <img src="images/watchmen/ada-watchmen-team.jpeg" alt="ADA Watchmen team photograph" />
+                <span class="photo-placeholder" aria-hidden="true">Add team photo</span>
+              </span>
+              <span class="photo-caption">WATCHMEN TEAM</span>
+            </button>
+          </div>
+          <div class="game-overlay" id="gameOverlay" hidden>
+            <div class="game-dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+              <button class="dialog-close" id="closeDialog" type="button" aria-label="Close dialog">×</button>
+              <p class="eyebrow" id="dialogEyebrow">MISSION</p>
+              <h3 id="dialogTitle">Mission panel</h3>
+              <div id="dialogContent"></div>
+            </div>
+          </div>
+          <dialog class="photo-lightbox" id="photoLightbox" aria-label="Photo viewer">
+            <button class="dialog-close" id="closePhotoLightbox" type="button" aria-label="Close photo">×</button>
+            <figure>
+              <img id="lightboxImage" alt="" />
+              <div class="lightbox-placeholder" id="lightboxPlaceholder" hidden>Photo not added yet. Add the named image in the matching images folder, then refresh this page.</div>
+              <figcaption id="lightboxCaption"></figcaption>
+            </figure>
+          </dialog>
+          <div class="game-toast" id="gameToast" role="status" aria-live="polite"></div>
+          <div class="game-start" id="gameStart">
+            <div class="start-card">
+              <p class="eyebrow">Five zones • one journey</p>
+              <h3>Ready, explorer?</h3>
+              <p>Meet Amin through five distinct places: a starting area, ADA campus, skills lab, club and leadership spaces, and a future-facing destination.</p>
+              <button class="game-button game-button-primary" id="startGame" type="button">Start adventure</button>
+            </div>
+          </div>
+        </div>
+        <div class="game-controls">
+          <p><kbd>A</kbd> <kbd>D</kbd> / <kbd>←</kbd> <kbd>→</kbd> Move <span>•</span> <kbd>Space</kbd> Jump <span>•</span> <kbd>E</kbd> / <kbd>Enter</kbd> Interact <span>•</span> <kbd>Esc</kbd> Pause / close</p>
+          <div class="touch-controls" aria-label="Touch controls">
+            <button type="button" data-control="left" aria-label="Move left">←</button>
+            <button type="button" data-control="right" aria-label="Move right">→</button>
+            <button type="button" data-control="jump" aria-label="Jump">Jump</button>
+            <button type="button" data-control="interact" aria-label="Interact">Use</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="mission-cards container" aria-label="About Amin">
+        <div class="mission-card active" tabindex="0">
+          <span class="card-index">01</span>
+          <h3>Academic path</h3>
+          <p>
+            I am a second-year Electrical and Electronics Engineering student at ADA University,
+            studying in a field that constantly challenges me to learn, reason, and build with purpose.
+          </p>
+          <ul>
+            <li>Academic focus: engineering and technology</li>
+            <li>Learning style: curiosity and practical problem solving</li>
+            <li>Goal: continuous personal and professional development</li>
+          </ul>
+        </div>
+        <div class="mission-card" tabindex="0">
+          <span class="card-index">02</span>
+          <h3>Leadership & teamwork</h3>
+          <p>
+            As a team leader in ADA Watchmen, I helped support security-related activities by coordinating responsibilities and communicating clearly with team members.
+          </p>
+          <ul>
+            <li>Coordinated team members</li>
+            <li>Helped organize security operations</li>
+            <li>Supported assigned tasks and responsibilities</li>
+          </ul>
+        </div>
+        <div class="mission-card" tabindex="0">
+          <span class="card-index">03</span>
+          <h3>Events & community</h3>
+          <p>
+            At CineMates Club, I assist in planning and organizing club events while collaborating with the team to create smooth and engaging experiences.
+          </p>
+          <ul>
+            <li>Participates in event planning</li>
+            <li>Coordinates tasks</li>
+            <li>Collaborates with team members for execution</li>
+          </ul>
+        </div>
+        <div class="mission-card" tabindex="0">
+          <span class="card-index">04</span>
+          <h3>Future goals</h3>
+          <p>
+            I aim to keep growing by gaining practical experience, learning new skills, improving my leadership and teamwork, and building professional connections.
+          </p>
+          <ul>
+            <li>Learn new skills</li>
+            <li>Meet people from diverse backgrounds</li>
+            <li>Explore engineering and technology</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="about-grid container">
+        <div class="panel">
+          <h3>Interests</h3>
+          <div class="tag-list">
+            <span>Fitness</span>
+            <span>Wrestling</span>
+            <span>Chess</span>
+            <span>Technology</span>
+            <span>Learning new skills</span>
+            <span>Meeting people</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Core strengths</h3>
+          <div class="tag-list">
+            <span>Problem Solving</span>
+            <span>Team Collaboration</span>
+            <span>Project Management</span>
+            <span>Critical Thinking</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Amin Mammadzade</p>
+        <div class="footer-links">
+          <a href="https://github.com/Zwoxy14" target="_blank" rel="noreferrer noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/amin-mammadzada-833427399/" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="circuit-game.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
