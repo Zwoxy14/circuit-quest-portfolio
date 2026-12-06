@@ -18,11 +18,17 @@ const createParticles = () => {
   const container = document.querySelector('.particles-bg');
   if (!container) return;
 
+  const setParticleLayerWidth = () => {
+    container.style.width = `${document.documentElement.clientWidth}px`;
+  };
+  setParticleLayerWidth();
+  window.addEventListener('resize', setParticleLayerWidth);
+
   const total = prefersReducedMotion ? 16 : 36;
   for (let index = 0; index < total; index += 1) {
     const particle = document.createElement('span');
     particle.className = 'particle';
-    particle.style.left = `${Math.random() * 100}%`;
+    particle.style.left = `${Math.random() * Math.max(0, container.clientWidth - 6)}px`;
     particle.style.top = `${Math.random() * 100}%`;
     particle.style.animationDelay = `${Math.random() * 12}s`;
     particle.style.animationDuration = `${9 + Math.random() * 12}s`;

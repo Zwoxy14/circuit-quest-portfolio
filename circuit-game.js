@@ -865,7 +865,7 @@
         context.fill();
       }
       for (const station of state.stations.filter((item) => item.kind === 'skill')) {
-        drawStorySign(station.x - 112, 228, 224, station.label, 'INTERACT TO EXPLORE', '#c5a0ff');
+        drawStorySign(station.x - 112, 145, 224, station.label, 'INTERACT TO EXPLORE', '#c5a0ff');
       }
       return;
     }
@@ -961,9 +961,10 @@
       const worldX = Number(slot.dataset.worldX);
       const screenX = worldX - state.cameraX;
       const width = slot.offsetWidth || 148;
-      const isVisible = screenX + width > -30 && screenX < state.width + 30;
+      const halfWidth = width / 2;
+      const isVisible = screenX + halfWidth > -30 && screenX - halfWidth < state.width + 30;
       slot.hidden = !isVisible;
-      if (isVisible) slot.style.left = `${screenX - width / 2}px`;
+      if (isVisible) slot.style.left = `${screenX}px`;
     }
   };
 
